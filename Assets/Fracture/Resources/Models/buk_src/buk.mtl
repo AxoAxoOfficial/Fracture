@@ -1,0 +1,145 @@
+newmtl 280f3542-4c5d-4f87-9ac3-d66802d6dcee
+Kd 1.000 1.000 1.000
+Ks 0.502 0.502 0.502
+Ns 30
+Ke 0.000 0.000 0.000
+map_Kd textures/9a317m_body_c_ussr_camo_green.jpg
+map_Ks textures/9a317m_body_n_s.jpg
+map_normal textures/9a317m_body_n_n.jpg
+map_ao textures/9a317m_body_ao_ao.jpg
+
+newmtl b8b2b085-8884-4e17-a7c0-42816cfea8a0
+Kd 1.000 1.000 1.000
+Ks 0.502 0.502 0.502
+Ns 30
+Ke 0.000 0.000 0.000
+map_Kd textures/headlight_glass_c.jpg
+map_Ks textures/headlight_glass_n_s.jpg
+map_normal textures/headlight_glass_n_n.jpg
+map_ao textures/headlight_glass_n_ao.jpg
+
+newmtl 79c9dcac-5f6e-4f02-82e0-aecf58aec9e1
+Kd 0.000 0.000 0.000
+Ks 1.000 1.000 1.000
+Ns 255
+Ke 0.000 0.000 0.000
+d 0.15
+map_Kd textures/headlight_glass_c.jpg
+map_Ks textures/headlight_glass_n_s.jpg
+map_normal textures/headlight_glass_n_n.jpg
+map_d textures/headlight_glass_c_a.png
+
+newmtl c57f651a-a77a-4009-8291-2fb258709097
+Kd 1.000 1.000 1.000
+Ks 0.502 0.502 0.502
+Ns 30
+Ke 0.000 0.000 0.000
+map_Kd textures/ussr_9a317m_phys_track_c_ussr_9a317m_phys_track_c.jpg
+map_Ks textures/ussr_9a317m_phys_track_n_s.jpg
+map_normal textures/ussr_9a317m_phys_track_n_n.jpg
+map_ao textures/ussr_9a317m_phys_track_ao_ao.jpg
+
+newmtl 42431a6c-1b14-4cb5-ad1b-d76f064cb8d9
+Kd 1.000 1.000 1.000
+Ks 0.502 0.502 0.502
+Ns 30
+Ke 0.000 0.000 0.000
+map_Kd textures/ussr_9a317m_track_c.jpg
+map_Ks textures/ussr_9a317m_track_n_s.jpg
+map_normal textures/ussr_9a317m_track_n_n.jpg
+map_ao textures/ussr_9a317m_track_ao_ao.jpg
+map_d textures/ussr_9a317m_track_c_a.png
+
+newmtl 65a4cc26-7e32-414e-aa84-481d0084ef53
+Kd 1.000 1.000 1.000
+Ks 0.502 0.502 0.502
+Ns 30
+Ke 0.000 0.000 0.000
+map_Kd textures/ussr_9a317m_track_c.jpg
+map_Ks textures/ussr_9a317m_track_n_s.jpg
+map_normal textures/ussr_9a317m_track_n_n.jpg
+map_ao textures/ussr_9a317m_track_ao_ao.jpg
+map_d textures/ussr_9a317m_track_c_a.png
+
+newmtl e2336fd6-d568-43f9-897c-ca4bce06c9d5
+Kd 1.000 1.000 1.000
+Ks 0.502 0.502 0.502
+Ns 30
+Ke 0.000 0.000 0.000
+map_Kd textures/9a317m_turret_c_ussr_camo_green.jpg
+map_Ks textures/9a317m_turret_n_s.jpg
+map_normal textures/9a317m_turret_n_n.jpg
+map_ao textures/9a317m_turret_ao_ao.jpg
+
+newmtl a915edf9-7524-4c63-9262-feb36bf46fe5
+Kd 1.000 1.000 1.000
+Ks 0.502 0.502 0.502
+Ns 30
+Ke 0.000 0.000 0.000
+map_Kd textures/9a317m_gun_c_ussr_camo_green.jpg
+map_Ks textures/9a317m_gun_n_s.jpg
+map_normal textures/9a317m_gun_n_n.jpg
+map_ao textures/9a317m_gun_ao_ao.jpg
+
+newmtl 7f0c67d4-f251-47b3-8ad9-1fc2e5e37a83
+Kd 1.000 1.000 1.000
+Ks 0.502 0.502 0.502
+Ns 30
+Ke 0.000 0.000 0.000
+map_Kd textures/9m317m_rocket_c_9m317m_rocket_c.jpg
+map_Ks textures/9m317m_rocket_n_s.jpg
+map_normal textures/9m317m_rocket_n_n.jpg
+map_ao textures/9m317m_rocket_ao_ao.jpg
+
+newmtl 9f4407a1-bfac-4054-9304-38ff6bb0119d
+Kd 1.000 1.000 1.000
+Ks 0.502 0.502 0.502
+Ns 30
+Ke 0.000 0.000 0.000
+map_Kd textures/9a317m_gun_c_ussr_camo_green_1.jpg
+map_Ks textures/9a317m_gun_n_s_1.jpg
+map_normal textures/9a317m_gun_n_n_1.jpg
+map_ao textures/9a317m_gun_ao_ao_1.jpg
+
+newmtl 2e6398d3-1f6c-437b-a478-1bda5ea4a58e
+Kd 1.000 1.000 1.000
+Ks 0.502 0.502 0.502
+Ns 30
+Ke 0.000 0.000 0.000
+map_Kd textures/net_b_c.jpg
+map_Ks textures/net_b_n_s.jpg
+map_normal textures/net_b_n_n.jpg
+map_ao textures/net_b_ao_ao.jpg
+map_d textures/net_b_c_a.png
+
+newmtl 7a204fea-c758-4fce-952a-ce4ea5094e52
+Kd 0.000 0.000 0.000
+Ks 1.000 1.000 1.000
+Ns 255
+Ke 0.000 0.000 0.000
+d 0.15
+map_Kd textures/side_glass_c.jpg
+map_Ks textures/side_glass_n_s.jpg
+map_normal textures/side_glass_n_n.jpg
+map_d textures/side_glass_c_a.png
+
+newmtl d40119a4-e1e2-4987-8fd1-39ab56921e07
+Kd 1.000 1.000 1.000
+Ks 0.502 0.502 0.502
+Ns 30
+Ke 0.000 0.000 0.000
+map_Kd textures/9a317m_gun_c_ussr_camo_green.jpg
+map_Ks textures/9a317m_gun_n_s.jpg
+map_normal textures/9a317m_gun_n_n.jpg
+map_ao textures/9a317m_gun_ao_ao.jpg
+
+newmtl 154614a7-56f3-4b0b-886e-4aa87c4af59d
+Kd 1.000 1.000 1.000
+Ks 0.502 0.502 0.502
+Ns 30
+Ke 0.000 0.000 0.000
+map_Kd textures/9a317m_turret_c_ussr_camo_green.jpg
+map_Ks textures/9a317m_turret_n_s.jpg
+map_normal textures/9a317m_turret_n_n.jpg
+map_ao textures/9a317m_turret_ao_ao.jpg
+

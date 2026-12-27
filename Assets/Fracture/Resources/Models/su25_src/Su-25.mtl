@@ -1,0 +1,104 @@
+newmtl 8c3e78e5-3ebf-4fc2-a98e-c762a6d4f28a
+Kd 1.000 1.000 1.000
+Ks 0.000 0.000 0.000
+Ns 30
+Ke 0.000 0.000 0.000
+map_Kd textures/su_apu_68um3_c.jpg
+map_Ks textures/su_apu_68um3_n_s.jpg
+map_normal textures/su_apu_68um3_n_n.jpg
+map_ao textures/su_apu_68um3_n_ao.jpg
+
+newmtl ba6cd4ad-bfdb-4def-a940-414e05ac0360
+Kd 1.000 1.000 1.000
+Ks 0.000 0.000 0.000
+Ns 30
+Ke 0.000 0.000 0.000
+map_Kd textures/su_25k_interior_c.jpg
+map_Ks textures/su_25k_interior_n_s.jpg
+map_normal textures/su_25k_interior_n_n.jpg
+map_ao textures/su_25k_interior_n_ao.jpg
+
+newmtl bcc07ae6-296e-4aa0-a109-4929390f2de7
+Kd 1.000 1.000 1.000
+Ks 0.000 0.000 0.000
+Ns 30
+Ke 0.000 0.000 0.000
+map_Kd textures/su_kh_25ml_missile_c.jpg
+map_Ks textures/su_kh_25ml_missile_n_s.jpg
+map_normal textures/su_kh_25ml_missile_n_n.jpg
+map_ao textures/su_kh_25ml_missile_n_ao.jpg
+
+newmtl e5c2f4c0-0131-4d76-8c9e-78621a0a111a
+Kd 0.000 0.000 0.000
+Ks 0.000 0.000 0.000
+Ns 255
+Ke 0.000 0.000 0.000
+d 0.1
+
+newmtl 38b8cf9a-5366-4768-ac35-2bdd37de021e
+Kd 1.000 1.000 1.000
+Ks 0.000 0.000 0.000
+Ns 30
+Ke 0.000 0.000 0.000
+d 1
+map_Kd textures/su_kh_29_missile_grid_c.jpg
+map_d textures/su_kh_29_missile_grid_c_a.png
+
+newmtl 703b6371-5ba8-408a-b6b2-53f5626dab19
+Kd 1.000 1.000 1.000
+Ks 0.000 0.000 0.000
+Ns 30
+Ke 0.000 0.000 0.000
+map_Kd textures/su_25_c.jpg
+map_Ks textures/su_25_n_s.jpg
+map_normal textures/su_25_n_n.jpg
+map_ao textures/su_25_n_ao.jpg
+
+newmtl 89d59b44-59f8-411e-bc69-86d81c5f444c
+Kd 1.000 1.000 1.000
+Ks 0.000 0.000 0.000
+Ns 30
+Ke 0.000 0.000 0.000
+map_Kd textures/aircraft_inside3_a.jpg
+map_Ks textures/aircraft_inside3_n_s.jpg
+map_normal textures/aircraft_inside3_n_n.jpg
+map_ao textures/aircraft_inside3_n_ao.jpg
+
+newmtl 00be1047-3a72-47eb-bc4c-8b8335062783
+Kd 0.000 0.000 0.000
+Ks 1.000 1.000 1.000
+Ns 255
+Ke 0.000 0.000 0.000
+d 0.17
+
+newmtl 5a1c702c-c644-4a12-8408-50c1a2bb305c
+Kd 1.000 1.000 1.000
+Ks 0.000 0.000 0.000
+Ns 30
+Ke 0.000 0.000 0.000
+map_Kd textures/su_25_pylon_c.jpg
+map_Ks textures/su_25_pylon_n_s.jpg
+map_normal textures/su_25_pylon_n_n.jpg
+map_ao textures/su_25_pylon_n_ao.jpg
+
+newmtl a9105548-b64a-43db-8f2c-5e5bb49431dc
+Kd 0.000 0.000 0.000
+Ks 0.000 0.000 0.000
+Ns 255
+Ke 0.000 0.000 0.000
+d 0.9
+
+newmtl 4375f09e-1289-403b-be8a-debb3c704b62
+Kd 0.000 0.000 0.000
+Ks 0.000 0.000 0.000
+Ns 255
+Ke 0.000 0.000 0.000
+d 0.9
+
+newmtl 3ce9bc47-abbd-448b-8684-632703b60a9e
+Kd 0.000 0.000 0.000
+Ks 0.000 0.000 0.000
+Ns 255
+Ke 0.000 0.000 0.000
+d 0.9
+
